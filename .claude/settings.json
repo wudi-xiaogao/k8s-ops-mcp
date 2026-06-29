@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "k8s-ops": {
+      "command": "D:/运维mcp/k8s-ops-mcp/k8s-ops-mcp.exe",
+      "env": {
+        "KUBECONFIG": "D:/运维mcp/k8s-ops-mcp/kubeconfig/kubeconfig.yaml",
+        "K8S_OPS_PROMETHEUS_URL": "http://192.168.18.18:30301",
+        "K8S_OPS_ALERTMANAGER_URL": "http://192.168.18.18:30302"
+      }
+    }
+  }
+}
